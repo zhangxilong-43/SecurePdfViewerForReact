@@ -1,0 +1,45 @@
+{
+  "name": "secure-pdf-viewer-react",
+  "version": "1.0.0",
+  "description": "Secure PDF viewer for React - Canvas-only rendering prevents XSS attacks from malicious PDFs",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangxilong-43/SecurePdfViewerForReact.git"
+  },
+  "keywords": [
+    "pdf",
+    "viewer",
+    "react",
+    "secure",
+    "canvas",
+    "xss-prevention",
+    "pdf-viewer"
+  ],
+  "author": "zhangxilong-43",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0",
+    "pdfjs-dist": ">=3.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "pdfjs-dist": "^4.9.155",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}
